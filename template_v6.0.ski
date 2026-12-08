@@ -71,7 +71,7 @@
                             <TemperatureWavelengthCellLibrary numTemperatures="100" numWavelengths="50"/>
                         </cellLibrary>
                         <dustEmissionWLG type="DisjointWavelengthGrid">
-                            <NestedLogWavelengthGrid minWavelengthBaseGrid="0.09 micron" maxWavelengthBaseGrid="2000 micron" numWavelengthsBaseGrid="100" minWavelengthSubGrid="1 micron" maxWavelengthSubGrid="30 micron" numWavelengthsSubGrid="100"/>
+                            <NestedLogWavelengthGrid minWavelengthBaseGrid="0.09 micron" maxWavelengthBaseGrid="2000 micron" numWavelengthsBaseGrid="100" minWavelengthSubGrid="1 micron" maxWavelengthSubGrid="30 micron" numWavelengthsSubGrid="200"/>
                         </dustEmissionWLG>
                         <wavelengthBiasDistribution type="WavelengthDistribution">
                             <DefaultWavelengthDistribution/>
